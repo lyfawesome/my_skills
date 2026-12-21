@@ -1,0 +1,4 @@
+interface:
+  display_name: "文档撰写与修订"
+  short_description: "面向实际读者撰写报告、手册、技术方案和说明文档，保留人工修订"
+  default_prompt: "用 $write-and-revise-documents 把这些资料整理成读者可以直接使用的文档，核实关键事实和步骤。"

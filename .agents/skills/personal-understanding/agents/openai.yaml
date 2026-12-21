@@ -1,0 +1,4 @@
+interface:
+  display_name: "脉络 · 个人理解地图"
+  short_description: "从本机 脉络 检索用户已有理解与推导路径，记录新的学习候选"
+  default_prompt: "使用 $personal-understanding 查找我已有的理解，用最少的新概念帮助我推导这个问题。"

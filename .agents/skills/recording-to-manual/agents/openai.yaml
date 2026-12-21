@@ -1,0 +1,4 @@
+interface:
+  display_name: "录屏到软件使用手册"
+  short_description: "从录屏解说和结构化操作证据编写、审阅并持续更新图文软件手册"
+  default_prompt: "使用 $recording-to-manual 根据录迹资料或录屏解说制作并迭代图文软件使用手册。"

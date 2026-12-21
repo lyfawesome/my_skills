@@ -1,0 +1,7 @@
+# 仅在使用者自己的电脑上配置
+.agents/skills/personal-understanding/agent-path.txt
+.agents/skills/recording-to-manual/local-tools.json
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+interface:
+  display_name: "解释代码设计"
+  short_description: "从硬约束、状态所有权、生命周期、依赖边界和替代方案解释设计取舍"
+  default_prompt: "Use $explain-code-design to derive why this code is structured this way and compare the viable alternatives."
+
+policy:
+  allow_implicit_invocation: true

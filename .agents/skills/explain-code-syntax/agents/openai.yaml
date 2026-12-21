@@ -1,0 +1,7 @@
+interface:
+  display_name: "解释陌生代码语法"
+  short_description: "逐符号解释陌生语法、声明、调用、执行顺序、类型变化和作用域"
+  default_prompt: "Use $explain-code-syntax to explain the unfamiliar syntax in this code and trace exactly what executes."
+
+policy:
+  allow_implicit_invocation: true

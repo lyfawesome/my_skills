@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Worktree Manager"
+  short_description: "Inventory, audit, seed, and safely retire Git worktrees."
+  default_prompt: "Use $multi-agent-git-workflow to audit and safely manage this project's worktrees."

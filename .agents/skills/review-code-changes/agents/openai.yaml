@@ -1,0 +1,4 @@
+interface:
+  display_name: "审查代码与合并风险"
+  short_description: "沿真实调用路径审查变更，区分新增缺陷、已有问题和待验证的风险"
+  default_prompt: "用 $review-code-changes 审查这次改动，按影响列出触发条件、证据和验证方法。"

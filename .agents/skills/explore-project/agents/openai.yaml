@@ -1,0 +1,4 @@
+interface:
+  display_name: "探索现有项目"
+  short_description: "从项目目标和实际入口梳理材料、模块、运行路径与接手时的阅读顺序"
+  default_prompt: "用 $explore-project 帮我接手这个项目，从整体目标讲到一条实际工作流程并给出阅读入口。"

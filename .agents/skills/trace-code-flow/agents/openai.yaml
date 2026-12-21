@@ -1,0 +1,4 @@
+interface:
+  display_name: "追踪代码执行路径"
+  short_description: "从输入、分支与赋值追踪到最终使用位置，解释数据为什么取这个值"
+  default_prompt: "用 $trace-code-flow 追踪这项设置从输入到生效的完整路径，指出关键分支与证据。"

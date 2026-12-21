@@ -1,0 +1,4 @@
+interface:
+  display_name: "资料调研与综合分析"
+  short_description: "围绕待决问题核对来源、时间与口径，整理冲突证据和可执行的结论"
+  default_prompt: "用 $research-and-synthesize 调研这个问题，比较可靠来源并说明哪些结论还需要验证。"
